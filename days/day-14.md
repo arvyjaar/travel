@@ -4,7 +4,7 @@
 
 ## Today’s ride
 
-**Final transit · ~843 km · ~64% expressway · ~9½ h riding · 09:00 PL → 22:00–23:00 LT**
+**Final transit · ~843 km · ~9½ h riding · Motorway ~64% · 07:30 PL → 20:30–21:30 LT · Sunset ~19:00 PL near Suwałki**
 
 **Today** · Ride home from Krosno through Podlasie and cross into Lithuania at Budzisko for a late arrival in Vilnius.
 
@@ -14,17 +14,17 @@ Keep Augustów and Budzisko in Maps. Reject any reroute via Belarus.
 
 | Leave | Tap to navigate | At the stop |
 |---|---|---|
-| 09:00 · Buda / camp | [Bielsk Podlaski](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Bielsk+Podlaski%2C+Poland&waypoints=Mi%C4%99dzyrzec+Podlaski%2C+Poland%7CSiemiatycze%2C+Poland) | Lunch · Try pierogi or babka ziemniaczana. |
-| 15:30 · Bielsk Podlaski | [Vilnius via Augustów and Budzisko](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Vilnius%2C+Lithuania&waypoints=August%C3%B3w%2C+Poland%7CBudzisko%2C+powiat+suwalski%2C+Poland) | Home · Advance clocks one hour at the border. |
+| 07:30 · Buda / camp | [Bielsk Podlaski](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Bielsk+Podlaski%2C+Poland&waypoints=Mi%C4%99dzyrzec+Podlaski%2C+Poland%7CSiemiatycze%2C+Poland) | Lunch · Try pierogi or babka ziemniaczana. |
+| 14:00 · Bielsk Podlaski | [Vilnius via Augustów and Budzisko](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Vilnius%2C+Lithuania&waypoints=August%C3%B3w%2C+Poland%7CBudzisko%2C+powiat+suwalski%2C+Poland) | Home · Advance clocks one hour at the border. |
 
 ## Riding notes
 
 - **Buda / camp** · DK19/S19 north past Rzeszów. Pause for coffee when convenient.
-- **Towards Bielsk** · Bypass Lublin. Aim for lunch around 14:30. Follow open S19 sections and DK19 gaps. Allow ~1 h for lunch. Try a light portion of babka ziemniaczana or pierogi.
+- **Towards Bielsk** · Bypass Lublin. Aim for lunch around 13:00. Follow open S19 sections and DK19 gaps. Allow ~1 h for lunch. Try a light portion of babka ziemniaczana or pierogi.
 - **Bielsk Podlaski** · Bypass Białystok. DK8 towards Augustów, then follow signs for Suwałki and S61. Take a light dinner break when convenient.
-- **Beyond Suwałki** · S61 → A5 towards Kaunas. Take 15 min at a signed service area before joining A1 east. Allow ~2¼ h riding plus the break. Expect Vilnius around 22:00 Lithuanian time, or closer to 23:00 with delays. Set the home address for the last leg.
+- **Beyond Suwałki** · S61 → A5 towards Kaunas. Take 15 min at a signed service area before joining A1 east. Allow ~2¼ h riding plus the break. Expect Vilnius around 20:30 Lithuanian time, or closer to 21:30 with delays. Set the home address for the last leg.
 
-**Evening ride** · Expect to finish after dark. At Suwałki check the weather, lights and how you both feel. If tired, stop and rest. Treat the arrival window as an estimate and keep the breaks even if traffic is slow.
+**Evening ride** · The 07:30 start keeps the riding after dark to roughly the last 1–1½ h, from around Suwałki. Breakfast before leaving; Buda and the camp may not serve it this early, so buy it in Krosno the evening before. At Suwałki check the weather, lights and how you both feel. If tired, stop and rest. Treat the arrival window as an estimate and keep the breaks even if traffic is slow.
 
 **Roads** · Carry ID. No motorcycle tolls expected on these Polish and Lithuanian roads. Check [GDDKiA road conditions](https://drogi.gddkia.gov.pl/) for works and [Via Lietuva](https://vialietuva.lt/) for changes before departure. Watch for wildlife and turning traffic on DK8. Use the Vilnius pin only as a city destination.
 

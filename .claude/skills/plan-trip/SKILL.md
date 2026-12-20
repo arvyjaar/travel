@@ -61,7 +61,7 @@ Plan around the limits of everyone joining the walk.
 - Last day: may also leave at 07:00–07:30 to cut riding after dark.
 - Arrive at the overnight stop at least 1 hour before sunset.
 - In bed or tent by 22:00, asleep by 23:00.
-- Last day only: aim for Vilnius at 22:00–23:00 local time. The sunset and bedtime rules do not apply on arrival home.
+- Last day only: reach Vilnius by 22:00–23:00 local time at the latest; earlier is better. The sunset and bedtime rules do not apply on arrival home.
 - Ride at a medium pace and allow time for stops: coffee, snacks, views, chats.
 
 ## Day types

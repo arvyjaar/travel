@@ -49,7 +49,7 @@ The motorway share is just above the target. Save the long break for Slovakia.
 
 **Krosno · 1 night**
 
-Pick tonight’s stop before the pass. Typical early September lows around 10–11 °C. Dinner at Buda if open or by the Rynek, ~1 km from the guesthouse. Take breakfast supplies to camp.
+Pick tonight’s stop before the pass. Typical early September lows around 10–11 °C. Dinner at Buda if open or by the Rynek, ~1 km from the guesthouse. Buy Friday’s breakfast for either stop: tomorrow leaves at 07:30, before most breakfasts are served.
 
 - **Room** · [Pensjonat Buda](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Restauracja+i+Pensjonat+Buda%2C+Jagiello%C5%84ska+4%2C+Krosno%2C+Poland) · Jagiellońska 4, [+48 884 320 053](tel:+48884320053). Request a quiet twin. Confirm private parking before booking.
 - **Tent** · [MOSiR Camper Park](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Camper+Park+MOSiR%2C+Bursaki%2C+Krosno%2C+Poland) · Bursaki by the pools, [+48 607 265 118](tel:+48607265118). Reception at the tennis courts, listed 07:00–22:00, season mid-April to late October. The operator explicitly lists tents and motorcycles. Kitchen and showers on site. Confirm early exit.

@@ -1,6 +1,6 @@
 # Bosnia 2027: trip overview
 
-Saturday 2027-08-28 to Friday 2027-09-10 (14 days). Plan to reach Vilnius on Friday at 22:00–23:00 Lithuanian time.
+Saturday 2027-08-28 to Friday 2027-09-10 (14 days). Plan to reach Vilnius on Friday at about 20:30–21:30 Lithuanian time, 22:00–23:00 at the latest.
 
 **The idea:** nature, not cities. Follow the mountains from the Una to Zelengora and the Drina. Finish with one evening on foot in Sarajevo. Skip Tara and Durmitor.
 
@@ -23,7 +23,7 @@ Distances and times are planning estimates.
 | [11 · Ride](days/day-11.md#todays-ride) | Tue 07.09 | Travel | Sutjeska → Foča → Drina canyon → Goražde → Rogatica → Romanija → [Uspinjaca or backup Grand Duplex, Sarajevo](days/day-11.md#tonight). Afternoon on foot | ~157 |
 | [12 · Ride](days/day-12.md#todays-ride) | Wed 08.09 | Transit | Sarajevo → Zenica → Maglaj → Svilaj → Szekszárd or Szálka | ~380–405 |
 | [13 · Ride](days/day-13.md#todays-ride) | Thu 09.09 | Transit | Szekszárd → Budapest ring → Košice → Dukla Pass → Krosno (PL), Pensjonat Buda or MOSiR campground | ~591 |
-| [14 · Ride](days/day-14.md#todays-ride) | Fri 10.09 | Transit | Leave Krosno at 09:00 → Lublin → Białystok → Augustów → Budzisko → Vilnius by ~22:00–23:00 LT. Avoid Belarus | ~843 |
+| [14 · Ride](days/day-14.md#todays-ride) | Fri 10.09 | Transit | Leave Krosno at 07:30 → Lublin → Białystok → Augustów → Budzisko → Vilnius by ~20:30–21:30 LT. Avoid Belarus | ~843 |
 
 ## Bases in Bosnia
 - **Una National Park (1 night)** · Visit Štrbački buk and Martin Brod waterfalls. Sleep beside the river at Camping Status Quo in Kulen Vakuf.
