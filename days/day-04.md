@@ -4,22 +4,22 @@
 
 ## Today’s ride
 
-**~140–150 km · 09:00–17:20 · Camp by 18:30**
+**Travel · ~140–150 km · ~3½ h riding · Gravel up to ~8 km · 09:00–17:20 · Arrive by 18:30 · Sunset 19:35**
 
-Ride from Slunj to the Dakota at Željava, then visit the Una waterfalls at Štrbački buk and Martin Brod. Kulen Vakuf is our riverside lunch stop and overnight base.
+**Today** · We ride from Slunj past the Željava Dakota into Bosnia for the Una waterfalls at Štrbački buk and Martin Brod, and camp by the river in Kulen Vakuf. If [Rastoke](day-03.md#rastoke-waterfalls) moved to this morning, walk first and ride at 09:30.
 
-If [Rastoke](day-03.md#rastoke-waterfalls) moved to this morning, walk 08:00–09:15 from Rooms Modrušan or 07:30–09:00 from [Camp Puškarić](day-03.md#camp-puškarić) after packing. Ride at 09:30. The first leg starts at your current location from either stop.
+**Preview** · [Slunj → Željava → Štrbački buk → Kulen Vakuf](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Rooms+Modru%C5%A1an%2C+Slunj%2C+Croatia&destination=44.56208%2C16.08904&waypoints=44.8576%2C15.7362%7CGrani%C4%8Dni+prijelaz+Iza%C4%8Di%C4%87%2C+Bosnia+and+Herzegovina%7C44.6561%2C16.0156) · [Kulen Vakuf → Martin Brod → camp](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=44.56208%2C16.08904&destination=Camping+Status+Quo%2C+Zamo%C5%A1%C4%87e+80%2C+Kulen+Vakuf%2C+Bosnia+and+Herzegovina&waypoints=44.4879%2C16.1366) · [Tonight](#tonight)
 
 | Leave | Tap to navigate | At the stop |
 |---|---|---|
-| 09:00 | [Željava · Dakota](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=44.8576%2C15.7362&waypoints=Grabovac%2C+Rakovica%2C+Croatia%7CLi%C4%8Dko+Petrovo+Selo%2C+Croatia) | 09:50 · Aircraft beside the road. Photos, 25 min. |
-| 10:15 | [Bihać](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Biha%C4%87%2C+Bosnia+and+Herzegovina&waypoints=Li%C4%8Dko+Petrovo+Selo%2C+Croatia%7CGrani%C4%8Dni+prijelaz+Iza%C4%8Di%C4%87%2C+Bosnia+and+Herzegovina) | Via Izačić. Cash and supplies ~11:35. [Castle if early](#optional-ostrožac-castle). |
-| 11:55 | [Štrbački buk parking](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=44.6561%2C16.0156&waypoints=Ripa%C4%8D%2C+Bosnia+and+Herzegovina%7C44.6231%2C16.0558) | 13:00 · Via Orašac, gate 3. Walk ~8–15 min each way. |
-| 14:10 | [Una bridge · Kulen Vakuf](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=44.56208%2C16.08904&waypoints=44.6231%2C16.0558) | 14:50 · Lunch near the bridge. Use marked parking. |
-| 15:40 | [Martin Brod parking](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=44.4879%2C16.1366) | 16:05 · Milančev buk. Allow ~10–15 min each way. |
-| 16:55 | [Camping Status Quo](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Camping+Status+Quo%2C+Zamo%C5%A1%C4%87e+80%2C+Kulen+Vakuf%2C+Bosnia+and+Herzegovina&waypoints=Kulen+Vakuf%2C+Bosnia+and+Herzegovina) | 17:20 · Camp by the Una in Kulen Vakuf. Confirm driveway first. |
+| 09:00 · Slunj | [Željava · Dakota](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=44.8576%2C15.7362&waypoints=Grabovac%2C+Rakovica%2C+Croatia%7CLi%C4%8Dko+Petrovo+Selo%2C+Croatia) | Photos · Aircraft beside the road, 25 min. |
+| 10:15 · Željava | [Bihać](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Biha%C4%87%2C+Bosnia+and+Herzegovina&waypoints=Li%C4%8Dko+Petrovo+Selo%2C+Croatia%7CGrani%C4%8Dni+prijelaz+Iza%C4%8Di%C4%87%2C+Bosnia+and+Herzegovina) | Supplies · Border at Izačić, then cash and food. |
+| 11:55 · Bihać | [Štrbački buk parking](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=44.6561%2C16.0156&waypoints=Ripa%C4%8D%2C+Bosnia+and+Herzegovina%7C44.6231%2C16.0558) | Waterfall · Gate 3, walk 8–15 min each way. |
+| 14:10 · Štrbački buk | [DžisriKebir · Kulen Vakuf bridge](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=44.56208%2C16.08904&waypoints=44.6231%2C16.0558) | Lunch · By the bridge, ~14:50. |
+| 15:40 · Kulen Vakuf | [Martin Brod parking](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=44.4879%2C16.1366) | Waterfall · Milančev buk, 10–15 min each way. |
+| 16:55 · Martin Brod | [Camping Status Quo](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Camping+Status+Quo%2C+Zamo%C5%A1%C4%87e+80%2C+Kulen+Vakuf%2C+Bosnia+and+Herzegovina&waypoints=Kulen+Vakuf%2C+Bosnia+and+Herzegovina) | Sleep · Camp by the Una, ~17:20. |
 
-**Tonight** · [Camping Status Quo](#camping-status-quo) · [+43 667 7717750](tel:+436677717750). Get the entrance pin and confirm locked overnight access for both bikes before committing.
+**Rastoke this morning** · Walk 08:00–09:15 from Rooms Modrušan or 07:30–09:00 from [Camp Puškarić](day-03.md#camp-puškarić) after packing, then shift the table by 30 min. **[Castle if early](#optional-ostrožac-castle)** · decide in Bihać.
 
 ### Choices on the road
 
@@ -27,25 +27,27 @@ If [Rastoke](day-03.md#rastoke-waterfalls) moved to this morning, walk 08:00–0
 - **Štrbački buk** · Ride beyond the ticket booth to the visitor lot if staff allow. Reject any D218 route through Croatia. [Wet roads](#gravel-sections-and-rain-alternative).
 - **Kulen Vakuf** · If still at lunch after 16:00 (16:20 with the castle), tap **Camping Status Quo** in the table and skip Martin Brod.
 
-[Full Day 4 route from Rooms Modrušan to Camping Status Quo](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Camping+Status+Quo%2C+Zamo%C5%A1%C4%87e+80%2C+Kulen+Vakuf%2C+Bosnia+and+Herzegovina&waypoints=44.8576%2C15.7362%7CLi%C4%8Dko+Petrovo+Selo%2C+Croatia%7CGrani%C4%8Dni+prijelaz+Iza%C4%8Di%C4%87%2C+Bosnia+and+Herzegovina%7CBiha%C4%87%2C+Bosnia+and+Herzegovina%7C44.6231%2C16.0558%7C44.6561%2C16.0156%7C44.6231%2C16.0558%7C44.56208%2C16.08904%7C44.4879%2C16.1366&origin=Rooms+Modru%C5%A1an%2C+Slunj%2C+Croatia)
-
 ### Parking and walks
 
-- **Željava** · [Aircraft photos](https://www.google.com/maps/search/?api=1&query=Douglas+C-47+Dakota%2C+%C5%BDeljava%2C+Croatia) · Stop on permitted hardstanding near the aircraft. It is visible from the road. Stay with the bikes and follow local restrictions.
-- **Štrbački buk** · From the final gravel parking area, allow ~500 m–1 km each way depending on the platforms you visit. [Photos and viewpoint](https://www.google.com/maps/search/?api=1&query=Štrbački+buk+Una+Bosnia+and+Herzegovina).
+- **Željava** · [Dakota on Maps](https://www.google.com/maps/search/?api=1&query=Douglas+C-47+Dakota%2C+%C5%BDeljava%2C+Croatia) · Stop on permitted hardstanding near the aircraft. It is visible from the road. Stay with the bikes and follow local restrictions.
+- **Štrbački buk** · From the final gravel parking area, allow ~500 m–1 km each way depending on the platforms you visit. [Štrbački buk on Maps](https://www.google.com/maps/search/?api=1&query=%C5%A0trba%C4%8Dki+buk+Una+Bosnia+and+Herzegovina).
 - **Kulen Vakuf** · The lunch pin marks DžisriKebir by the bridge. Parking at the restaurant is unconfirmed. Allow ~5 min on foot if you find marked spaces nearby.
-- **Martin Brod** · [Waterfall photos](https://www.google.com/maps/search/?api=1&query=Milan%C4%8Dev+buk%2C+Martin+Brod%2C+Bosnia+and+Herzegovina) · The pin is a reported daytime lot. Check the bridge and parking signs locally. Budget ~0.6–1 km each way to [Milančev buk](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Milan%C4%8Dev+buk%2C+Martin+Brod%2C+Bosnia+and+Herzegovina) via village paths, an estimate from the lot and falls coordinates. The main view is about a minute from the actual ticket gate. Follow marked paths only.
+- **Martin Brod** · [Milančev buk on Maps](https://www.google.com/maps/search/?api=1&query=Milan%C4%8Dev+buk%2C+Martin+Brod%2C+Bosnia+and+Herzegovina) · The pin is a reported daytime lot. Check the bridge and parking signs locally. Budget ~0.6–1 km each way to [Milančev buk](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Milan%C4%8Dev+buk%2C+Martin+Brod%2C+Bosnia+and+Herzegovina) via village paths, an estimate from the lot and falls coordinates. The main view is about a minute from the actual ticket gate. Follow marked paths only.
 
 ## Optional Ostrožac Castle
 
-**Decision in Bihać** · [Castle photos](https://www.google.com/maps/search/?api=1&query=Stari+grad+Ostro%C5%BEac%2C+Cazin%2C+Bosnia+and+Herzegovina) · Take this detour only if shopping is done by **11:25** and the park confirms afternoon access to both waterfalls. Otherwise ride straight to Štrbački buk. The castle is northeast of Bihać, away from the Una park route. Returning through Bihać adds **~34 km and 1 h 40** including the visit. Total **~175–185 km**.
+**Decision in Bihać** · [Ostrožac on Maps](https://www.google.com/maps/search/?api=1&query=Stari+grad+Ostro%C5%BEac%2C+Cazin%2C+Bosnia+and+Herzegovina) · Take this detour only if shopping is done by **11:25** and the park confirms afternoon access to both waterfalls. Otherwise ride straight to Štrbački buk. The castle is northeast of Bihać, away from the Una park route. Returning through Bihać adds **~34 km and 1 h 40** including the visit. Total **~175–185 km**.
 
 1. **11:25–11:50** · [Bihać → Ostrožac Castle](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Stari+grad+Ostro%C5%BEac%2C+Cazin%2C+Bosnia+and+Herzegovina) · Ride M-14 along the Una, then M-4.2 towards Cazin. Follow the fortress signs and park beside the entrance. Allow ~1–2 min on foot to the gate.
 2. **11:50–12:40** · Walk the sculpture garden and see the towers and Berks castle exterior. Parts may be closed for restoration. Recheck [opening hours](https://ckt.ba/information-for-tourists/) before the trip.
 3. **12:40–14:10** · [Castle → Bihać → Ripač → Orašac → Štrbački buk parking](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=44.6561%2C16.0156&waypoints=Biha%C4%87%2C+Bosnia+and+Herzegovina%7CRipa%C4%8D%2C+Bosnia+and+Herzegovina%7C44.6231%2C16.0558) · Retrace M-4.2 and M-14, then join M5. Keep the full waterfall walk until 15:20.
 4. Resume [today’s ride](#todays-ride) at the Kulen Vakuf bridge link. Take a **packed lunch** in Kulen Vakuf at 16:00–16:20. Visit Martin Brod 16:45–17:35 and reach Status Quo around **18:00**. If behind schedule at lunch, go straight to camp.
 
-## Camping Status Quo
+## Tonight
+
+**Kulen Vakuf · 1 night**
+
+Camping Status Quo · [+43 667 7717750](tel:+436677717750) · **security unconfirmed**: get the entrance pin and confirm locked overnight access for both bikes · [Navigate](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Camping+Status+Quo%2C+Zamo%C5%A1%C4%87e+80%2C+Kulen+Vakuf%2C+Bosnia+and+Herzegovina)
 
 **Camping Status Quo**, Zamošće 80, Kulen Vakuf. Riverside tent pitches, showers and toilets. September 2026 visitors praised the clean facilities and helpful hosts. Bring cash. Confirm availability for two tents on 31 August 2027.
 
@@ -114,7 +116,7 @@ Keep Štrbački buk first. If still at lunch after 16:00 on the main route or 16
   - The Una valley was a front line in the 1990s war.
   - Stay on park trails, boardwalks and used roads.
   - Never take the **4x4 track "Martin Brod – Una canyon – Drvar"**. Riders report mine warning signs along it.
-  - Check any off-road idea first in the **BHMAC "Mine Suspected Areas" app** or on the **EUFOR "Pazi mine" map**.
+  - Check any off-road idea first in the **BHMAC "Mine Suspected Areas" app** or on the [EUFOR minefield maps](https://www.euforbih.org/index.php/en/bih-minefield-maps).
   - Treat red skull signs and tape as absolute.
 - **The off-road shortcut "past Doljani to Gorjevac"** that some route sites suggest. It runs along the Croatian border and is not maintained.
 - **Croatian detours** suggested by navigation (D218). They mean two extra border checks.
@@ -167,4 +169,4 @@ Keep Štrbački buk first. If still at lunch after 16:00 on the main route or 16
 - https://www.wikiloc.com/offroading-trails/martin-brod-una-canyon-drvar-19457079 (undated; page blocks automated reading)
 - https://reliefweb.int/report/bosnia-and-herzegovina/there-s-app (undated)
 - https://www.mineactionreview.org/assets/downloads/BiH_Clearing_the_Mines_2025.pdf (2025)
-- https://mail.euforbih.org/pazimine (undated, live map)
+- https://www.euforbih.org/index.php/en/bih-minefield-maps (known mine and unexploded ordnance areas)

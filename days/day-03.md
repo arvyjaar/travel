@@ -4,26 +4,26 @@
 
 ## Today’s ride
 
-**~590–610 km · 09:00–17:50 · Rastoke on foot after check-in**
+**Transit · ~590–610 km · ~7¾ h riding · Motorway 50–54% · 09:00–17:50 · Arrive by 18:40 · Sunset 19:40**
 
-Tap the next stop from your current location. Check [road 81 and tolls](#road-checks-and-fallback) before leaving.
+**Today** · We ride from Banská Štiavnica across the Danube and past Lake Balaton to Slunj, then walk to the Rastoke waterfalls. Check [road 81 and tolls](#road-checks-and-fallback) before leaving.
+
+[Preview · Banská Štiavnica → Slunj](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Bansk%C3%A1+%C5%A0tiavnica%2C+Slovakia&destination=Rooms+Modru%C5%A1an%2C+Trg+Zrinskih+i+Frankopana+3%2C+Slunj%2C+Croatia&waypoints=Kom%C3%A1rno%2C+Slovakia%7CM%C3%B3r%2C+Hungary) · [Tonight](#tonight)
 
 | Leave | Tap to navigate | At the stop |
 |---|---|---|
-| 09:00 | [Komárno](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Kom%C3%A1rno%2C+Slovakia&waypoints=Levice%2C+Slovakia) | Via Levice. Optional coffee before crossing the Danube. |
-| 11:15 | [M7 past Siófok](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=M7%2C+Si%C3%B3fok%2C+Hungary&waypoints=Kom%C3%A1rom%2C+Hungary%7CKisb%C3%A9r%2C+Hungary%7CM%C3%B3r%2C+Hungary) | Via Kisbér and Mór. Lunch at a convenient rest area. |
-| 13:45 | [Rooms Modrušan](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Rooms+Modru%C5%A1an%2C+Trg+Zrinskih+i+Frankopana+3%2C+Slunj%2C+Croatia&waypoints=A4%2C+Gori%C4%8Dan%2C+Croatia%7CA1%2C+Karlovac%2C+Croatia) or [Camp Puškarić](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Camp+Pu%C5%A1kari%C4%87%2C+Melni%C4%8Dka+3%2C+Slunj%2C+Croatia&waypoints=A4%2C+Gori%C4%8Dan%2C+Croatia%7CA1%2C+Karlovac%2C+Croatia) | M7 → Goričan → A4 → Zagreb bypass → A1 → Karlovac → D1. Arrive ~17:50. Secure both bikes. |
-| 18:00 / 18:20 | [Walk to Rastoke](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Rastoke%2C+Slunj%2C+Croatia) | Rooms ~500 m each way. [Camp](#camp-puškarić) ~1–1.5 km each way. |
+| 09:00 · Banská Štiavnica | [Komárno](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Kom%C3%A1rno%2C+Slovakia&waypoints=Levice%2C+Slovakia) | Coffee · Optional, before crossing the Danube. |
+| 11:15 · Komárno | [MOL Siófok North · M7 km 94](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=46.955901%2C18.154285&waypoints=Kom%C3%A1rom%2C+Hungary%7CKisb%C3%A9r%2C+Hungary%7CM%C3%B3r%2C+Hungary) | Lunch · Via Kisbér and Mór. Look for Sóstói pihenő. |
+| 13:45 · MOL Siófok North | [Rooms Modrušan](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Rooms+Modru%C5%A1an%2C+Trg+Zrinskih+i+Frankopana+3%2C+Slunj%2C+Croatia&waypoints=A4%2C+Gori%C4%8Dan%2C+Croatia%7CA1%2C+Karlovac%2C+Croatia) or [Camp Puškarić](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Camp+Pu%C5%A1kari%C4%87%2C+Melni%C4%8Dka+3%2C+Slunj%2C+Croatia&waypoints=A4%2C+Gori%C4%8Dan%2C+Croatia%7CA1%2C+Karlovac%2C+Croatia) | Sleep · Via Goričan and Karlovac, arrive ~17:50. |
+| 18:00 · Rooms (camp 18:20) | [Walk to Rastoke](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Rastoke%2C+Slunj%2C+Croatia) | Walk · Mills and waterfalls, about 75 min. |
 
-**Tonight** · [Rooms Modrušan](#overnight-in-slunj) · [+385 98 700 254](tel:+38598700254). Confirm locked garage space for both loaded bikes. For [Camp Puškarić](#camp-puškarić) call [+385 91 510 7536](tel:+385915107536).
+**Rastoke on foot** · From the rooms ~500 m each way; from [the camp](#camp-puškarić) ~1–1.5 km each way.
 
 **Dinner on foot** · [Petro by the water](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Restoran+Petro%2C+Rastoke%2C+Slunj%2C+Croatia) or [Ambar above the bridge](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Restoran+Ambar%2C+Gojka+%C5%A0u%C5%A1ka+1%2C+Slunj%2C+Croatia).
 
-[Full riding preview to Rooms Modrušan](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Rooms+Modru%C5%A1an%2C+Trg+Zrinskih+i+Frankopana+3%2C+Slunj%2C+Croatia&waypoints=Levice%2C+Slovakia%7CKom%C3%A1rno%2C+Slovakia%7CKom%C3%A1rom%2C+Hungary%7CKisb%C3%A9r%2C+Hungary%7CM%C3%B3r%2C+Hungary%7CM7%2C+Si%C3%B3fok%2C+Hungary%7CA4%2C+Gori%C4%8Dan%2C+Croatia%7CA1%2C+Karlovac%2C+Croatia&origin=Bansk%C3%A1+%C5%A0tiavnica%2C+Slovakia)
-
 ## Route notes
 
-- Cross the Danube to Komárom. Follow 13 and 81 towards Székesfehérvár, then M7 towards Letenye. Stay on M7 past Lake Balaton.
+- Cross the Danube to Komárom. Follow 13 and 81 towards Székesfehérvár, then M7 towards Letenye. Use the signed rest area on your side at km 94 (Észak). If you miss it, continue to the next signed stop towards Letenye and use the 13:45 links from there.
 - After Goričan take A4 → A3 Zagreb bypass → A1 towards Karlovac. Pass the falls on D1 and park at your overnight stop before exploring.
 
 ## Summary from Banská Štiavnica
@@ -34,11 +34,17 @@ Tap the next stop from your current location. Check [road 81 and tolls](#road-ch
 
 ## Rastoke waterfalls
 
-[Rastoke photos](https://www.google.com/maps/search/?api=1&query=Rastoke%2C+Slunj%2C+Croatia) · Watch the Slunjčica drop between the mill houses into the Korana. Start with the bridge panorama, then follow the signed public path beside the water. From Rooms Modrušan allow 75 minutes including the approach and photo stops. The free out-and-back walk avoids relying on evening admission to the paid **Vodene tajne** circuit or private estates. Recheck access for 2027 (tourist board guidance from 2023).
+[Rastoke on Maps](https://www.google.com/maps/search/?api=1&query=Rastoke%2C+Slunj%2C+Croatia) · Watch the Slunjčica drop between the mill houses into the Korana. Start with the bridge panorama, then follow the signed public path beside the water. From Rooms Modrušan allow 75 minutes including the approach and photo stops. The free out-and-back walk avoids relying on evening admission to the paid **Vodene tajne** circuit or private estates. Recheck access for 2027 (tourist board guidance from 2023).
 
 **Late arrival or slippery paths** — Have dinner in Slunj and do the walk **08:00–09:15 on day 4** from the rooms or **07:30–09:00** from camp before checking out. Leave at 09:30 and shorten the Una loop if necessary. Keep Rastoke in both plans.
 
-## Overnight in Slunj
+## Tonight
+
+**Slunj · 1 night**
+
+Rooms Modrušan · [+385 98 700 254](tel:+38598700254) · **security unconfirmed**: confirm locked garage space for both bikes · [Navigate](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Rooms+Modru%C5%A1an%2C+Trg+Zrinskih+i+Frankopana+3%2C+Slunj%2C+Croatia)
+
+Camp Puškarić · [+385 91 510 7536](tel:+385915107536) · **security unconfirmed** · [Navigate](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Camp+Pu%C5%A1kari%C4%87%2C+Melni%C4%8Dka+3%2C+Slunj%2C+Croatia)
 
 [Rooms Modrušan](https://slunj-rastoke.hr/en/properties/rooms-modrusan/), Trg Zrinskih i Frankopana 3, about 500 m from the waterfalls. **Security unconfirmed.** Guests mention a motorcycle garage. Call [+385 98 700 254](tel:+38598700254) before booking and ask for two beds and space for both loaded bikes in a garage locked overnight. Confirm who has access and when the garage opens. Only use the room if confirmed. Leave neither bike on the street.
 
@@ -53,7 +59,7 @@ Tap the next stop from your current location. Check [road 81 and tolls](#road-ch
 ## Road checks and fallback
 
 - Watch for broken pavement on road 81 near Magyaralmás (2025 report, current condition unconfirmed). Check [Útinform](https://www.utinform.hu/) before leaving. In rain allow extra time on the bends into Slunj.
-- If road 81 is disrupted, take the Budapest bypass from the start. Use [Banská Štiavnica → Šahy → Vác](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Duna-korz%C3%B3%2C+V%C3%A1c%2C+Hungary&waypoints=Sv%C3%A4t%C3%BD+Anton%2C+Slovakia%7CHontianske+Nemce%2C+Slovakia%7C%C5%A0ahy%2C+Slovakia) then [Vác → Budapest bypass → Lake Balaton](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=M7%2C+Si%C3%B3fok%2C+Hungary&waypoints=M0%2C+Vecs%C3%A9s%2C+Hungary). Resume at Siófok with the 13:45 links. Compare live ETAs before choosing.
+- If road 81 is disrupted, take the Budapest bypass from the start. Use [Banská Štiavnica → Šahy → Vác](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Duna-korz%C3%B3%2C+V%C3%A1c%2C+Hungary&waypoints=Sv%C3%A4t%C3%BD+Anton%2C+Slovakia%7CHontianske+Nemce%2C+Slovakia%7C%C5%A0ahy%2C+Slovakia) then [Vác → M0 → MOL Siófok North](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=46.955901%2C18.154285&waypoints=M0%2C+Vecs%C3%A9s%2C+Hungary). Resume at the rest area with the 13:45 links. Compare live ETAs before choosing.
 - Check Hungary’s D1M e-vignette for each bike before motorway use and Croatia’s Crolibertas payment arrangements before departure. Recheck 2027 rules and prices.
 
 ## Dinner in Rastoke
@@ -80,3 +86,4 @@ Tap the next stop from your current location. Check [road 81 and tolls](#road-ch
 - https://e-autopalyamatrica.hu/en/autopalyamatrica-2026 (2026)
 - https://total-croatia-news.com/news/croatia-crolibertas/ (2026)
 - https://total-croatia-news.com/news/croatian-toll-system-fines/ (Dec 2026)
+- https://molgroupcards.com/hu/toltoallomaskereso/download (MOL station list, Siófok M7 I, km 94, észak)

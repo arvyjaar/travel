@@ -4,27 +4,21 @@
 
 ## Today’s ride
 
-**Scenic transit · Tarnów → Nowy Sącz → Snozka Pass → High Tatras → Donovaly → Banská Štiavnica**
+**Transit · ~390–410 km · ~7½ h riding · Motorway ~18% · 09:00–18:00 · Arrive by 18:35 · Sunset 19:35**
 
-From Camping 202, use the table below. From [Sandomierz or Lake Tarnobrzeskie](#early-starts), ride to Lisia Góra first. Tap each destination while parked.
+**Today** · We ride from Tarnów along the Dunajec to Snozka Pass, under the High Tatras and over Donovaly to Banská Štiavnica. From Sandomierz or the lake, start with the [early ride to Lisia Góra](#early-starts).
 
-### Tarnów via Nowy Sącz
-
-**~390–410 km · Aim for 18:00** · [Snozka views](https://www.google.com/maps/search/?api=1&query=Prze%C5%82%C4%99cz+Snozka%2C+Poland)
+**Preview** · [Tarnów → Snozka → Ždiar lunch](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Camping+202+Pod+Jab%C5%82oniami%2C+Tarn%C3%B3w%2C+Poland&destination=Penzi%C3%B3n+Tatry%2C+%C5%BDdiar+680%2C+Slovakia&waypoints=Gr%C3%B3dek+nad+Dunajcem%2C+Poland%7C49.4510765%2C20.3185892%7C%C5%81ysa+Polana%2C+Poland) · [Ždiar → Banská Štiavnica](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Penzi%C3%B3n+Tatry%2C+%C5%BDdiar+680%2C+Slovakia&destination=Skautsk%C3%BD+dom%2C+Antona+P%C3%A9cha+2%2C+Bansk%C3%A1+%C5%A0tiavnica%2C+Slovakia&waypoints=Tatransk%C3%A1+%C5%A0trba%2C+Slovakia)
 
 | Leave | Tap to navigate | At the stop |
 |---|---|---|
-| 09:00 | [Nowy Sącz](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Nowy+S%C4%85cz%2C+Poland&waypoints=Zakliczyn%2C+Ma%C5%82opolskie%2C+Poland%7CGr%C3%B3dek+nad+Dunajcem%2C+Poland) | 10:35 · DW975 past Lake Rożnów. Optional coffee. |
-| 10:50 | [Snozka Pass parking](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=49.4510765%2C20.3185892&waypoints=Kro%C5%9Bcienko+nad+Dunajcem%2C+Poland) | DW969 via Łącko. Views beside the lot, 0–2 min on foot. |
-| After 10 min | [Ždiar · Goral restaurant](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Penzi%C3%B3n+Tatry%2C+%C5%BDdiar+680%2C+Slovakia&waypoints=D%C4%99bno%2C+Nowy+Targ+County%2C+Poland%7C%C5%81ysa+Polana%2C+Poland) | 13:20 · Park outside Penzión Tatry. Lunch until 13:55. |
-| 13:55 | [Ružomberok](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Ru%C5%BEomberok%2C+Slovakia&waypoints=Tatransk%C3%A1+Lomnica%2C+Slovakia%7CStar%C3%BD+Smokovec%2C+Slovakia%7CTatransk%C3%A1+%C5%A0trba%2C+Slovakia) | II/537 under the Tatras, then II/538, I/18 and D1. Pass through towards Donovaly. |
-| 16:15 | [Old Castle campsite](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Skautsk%C3%BD+dom%2C+Antona+P%C3%A9cha+2%2C+Bansk%C3%A1+%C5%A0tiavnica%2C+Slovakia&waypoints=Donovaly%2C+Slovakia%7CBansk%C3%A1+Bystrica%2C+Slovakia) or [Kachelman](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Penzi%C3%B3n+Kachelman%2C+Kammerhofsk%C3%A1+18%2C+Bansk%C3%A1+%C5%A0tiavnica%2C+Slovakia&waypoints=Donovaly%2C+Slovakia%7CBansk%C3%A1+Bystrica%2C+Slovakia) | I/59 over Donovaly, then R1 and I/51. Check in by 18:00. |
+| 09:00 · Camping 202 | [Nowy Sącz](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Nowy+S%C4%85cz%2C+Poland&waypoints=Zakliczyn%2C+Ma%C5%82opolskie%2C+Poland%7CGr%C3%B3dek+nad+Dunajcem%2C+Poland) | Coffee · Optional, past Lake Rożnów ~10:35. |
+| 10:50 · Nowy Sącz | [Snozka Pass parking](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=49.4510765%2C20.3185892&waypoints=Kro%C5%9Bcienko+nad+Dunajcem%2C+Poland) | View · Pieniny and Tatras, 10 min stop. |
+| 12:00 · Snozka Pass | [Ždiar · Goral restaurant](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Penzi%C3%B3n+Tatry%2C+%C5%BDdiar+680%2C+Slovakia&waypoints=D%C4%99bno%2C+Nowy+Targ+County%2C+Poland%7C%C5%81ysa+Polana%2C+Poland) | Lunch · Park outside Penzión Tatry, until 13:55. |
+| 13:55 · Ždiar | [Ružomberok](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Ru%C5%BEomberok%2C+Slovakia&waypoints=Tatransk%C3%A1+Lomnica%2C+Slovakia%7CStar%C3%BD+Smokovec%2C+Slovakia%7CTatransk%C3%A1+%C5%A0trba%2C+Slovakia) | Pass through · Cesta slobody under the Tatras, then D1. |
+| 16:15 · Ružomberok | [Old Castle campsite](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Skautsk%C3%BD+dom%2C+Antona+P%C3%A9cha+2%2C+Bansk%C3%A1+%C5%A0tiavnica%2C+Slovakia&waypoints=Donovaly%2C+Slovakia%7CBansk%C3%A1+Bystrica%2C+Slovakia) or [Kachelman](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Penzi%C3%B3n+Kachelman%2C+Kammerhofsk%C3%A1+18%2C+Bansk%C3%A1+%C5%A0tiavnica%2C+Slovakia&waypoints=Donovaly%2C+Slovakia%7CBansk%C3%A1+Bystrica%2C+Slovakia) | Sleep · Over Donovaly, check in by 18:00. |
 
-[Full scenic preview](https://www.google.com/maps/dir/?api=1&origin=Camping+202+Pod+Jab%C5%82oniami%2C+Tarn%C3%B3w%2C+Poland&destination=Skautsk%C3%BD+dom%2C+Antona+P%C3%A9cha+2%2C+Bansk%C3%A1+%C5%A0tiavnica%2C+Slovakia&waypoints=Zakliczyn%2C+Ma%C5%82opolskie%2C+Poland%7CGr%C3%B3dek+nad+Dunajcem%2C+Poland%7CNowy+S%C4%85cz%2C+Poland%7C49.4510765%2C20.3185892%7C%C5%81ysa+Polana%2C+Poland%7CPenzi%C3%B3n+Tatry%2C+%C5%BDdiar+680%2C+Slovakia%7CTatransk%C3%A1+%C5%A0trba%2C+Slovakia%7CRu%C5%BEomberok%2C+Slovakia%7CDonovaly%2C+Slovakia&travelmode=driving)
-
-**Optional lake stop** · Instead of riding straight to Ružomberok, open [Štrbské Pleso central parking](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Centr%C3%A1lne+parkovisko%2C+%C5%A0trbsk%C3%A9+Pleso%2C+Slovakia&waypoints=Tatransk%C3%A1+Lomnica%2C+Slovakia%7CStar%C3%BD+Smokovec%2C+Slovakia). Allow ~10–15 min each way to [the lakeshore](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Grand+Hotel+Kempinski+High+Tatras%2C+%C5%A0trbsk%C3%A9+Pleso%2C+Slovakia) plus parking time. Take a shorter lunch or skip the lake if the ETA slips past 18:30. Then [continue to Ružomberok](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Ru%C5%BEomberok%2C+Slovakia&waypoints=Tatransk%C3%A1+%C5%A0trba%2C+Slovakia).
-
-**Tonight** · [Call camp](tel:+421905382885) or [call Kachelman](tel:+421903721211). Call first to confirm locked parking for both bikes. Leave luggage indoors or secured before the [walk to Trinity Square](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=N%C3%A1mestie+sv%C3%A4tej+Trojice%2C+Bansk%C3%A1+%C5%A0tiavnica%2C+Slovakia). Allow 2–3 km for the full old town stroll.
+**Optional lake stop** · Instead of riding straight to Ružomberok, open [Štrbské Pleso central parking](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Centr%C3%A1lne+parkovisko%2C+%C5%A0trbsk%C3%A9+Pleso%2C+Slovakia&waypoints=Tatransk%C3%A1+Lomnica%2C+Slovakia%7CStar%C3%BD+Smokovec%2C+Slovakia). Allow ~10–15 min each way to [the lakeshore by Grand Hotel Kempinski](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Grand+Hotel+Kempinski+High+Tatras%2C+%C5%A0trbsk%C3%A9+Pleso%2C+Slovakia) plus parking time. Take a shorter lunch or skip the lake if the ETA slips past 18:30. Then [continue to Ružomberok](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Ru%C5%BEomberok%2C+Slovakia&waypoints=Tatransk%C3%A1+%C5%A0trba%2C+Slovakia).
 
 ### Early starts
 
@@ -33,9 +27,17 @@ These departures are earlier than the usual 09:00 because both starts add a ride
 - **Sandomierz** · Leave around 07:00 via Tarnobrzeg and Mielec. Total ~500–525 km.
 - **Lake Tarnobrzeskie** · Leave around 07:30 via Mielec. Total ~475–505 km.
 
-[Sandomierz → Lisia Góra](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Lisia+G%C3%B3ra%2C+Poland&waypoints=Tarnobrzeg%2C+Poland%7CMielec%2C+Poland) or [lake → Lisia Góra](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Lisia+G%C3%B3ra%2C+Poland&waypoints=Mielec%2C+Poland) · Aim to pass Lisia Góra by 09:00. Open [Nowy Sącz in the table](#tarnów-via-nowy-sącz) from there, bypassing Camping 202. Allow for the extra distance from Lisia Góra. Check the ETA with breaks and drop the optional lake walk first if behind.
+[Sandomierz → Lisia Góra](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Lisia+G%C3%B3ra%2C+Poland&waypoints=Tarnobrzeg%2C+Poland%7CMielec%2C+Poland) or [lake → Lisia Góra](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Lisia+G%C3%B3ra%2C+Poland&waypoints=Mielec%2C+Poland) · Aim to pass Lisia Góra by 09:00. Open [Nowy Sącz in the table](#todays-ride) from there, bypassing Camping 202. Allow for the extra distance from Lisia Góra. Check the ETA with breaks and drop the optional lake walk first if behind.
 
-## Overnight in Banská Štiavnica
+## Tonight
+
+**Banská Štiavnica · 1 night**
+
+Stanovanie pod Starým zámkom (tents) · [+421 905 382 885](tel:+421905382885) · **security unconfirmed** · [Navigate](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Skautsk%C3%BD+dom%2C+Antona+P%C3%A9cha+2%2C+Bansk%C3%A1+%C5%A0tiavnica%2C+Slovakia)
+
+Penzión Kachelman (rooms) · [+421 903 721 211](tel:+421903721211) · **security unconfirmed** · [Navigate](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Penzi%C3%B3n+Kachelman%2C+Kammerhofsk%C3%A1+18%2C+Bansk%C3%A1+%C5%A0tiavnica%2C+Slovakia)
+
+Leave luggage indoors or secured before the [walk to Trinity Square](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=N%C3%A1mestie+sv%C3%A4tej+Trojice%2C+Bansk%C3%A1+%C5%A0tiavnica%2C+Slovakia), 2–3 km for the old town.
 
 **Conditional camping option** — [Stanovanie pod Starým zámkom](https://hostel.stiavnica.sk/stanovanie-v-centre-banskej-stiavnice/) has garden pitches and [shared on-site parking](https://hostel.stiavnica.sk/dalsie-sluzby/). **Security unconfirmed.** Call +421 905 382 885 before committing to confirm two tent pitches and locked overnight parking for both bikes. August nights typically reach [11–15 °C](https://weather-and-climate.com/banska-stiavnica-banskobystricky-kraj-sk-August-averages). Check the overnight forecast and use a secure indoor alternative if below 8 °C.
 
@@ -77,15 +79,13 @@ These departures are earlier than the usual 09:00 because both starts add a ride
 - **Zakopane town centre:** traffic jams. The route bypasses it via Bukowina.
 - **Debris and gravel on curves** in the Tatras; cyclists and buses on Cesta slobody
 - **Cesta slobody through Tatranská Lomnica:** most of II/537 was rebuilt, but the stretch through Tatranská Lomnica was left as a milled, patched surface in 2024 and its full rebuild had no funding. Expect a rough surface or roadworks there; slow down. (Unconfirmed for 2027, newest dated source 2024.)
-- **Banská Štiavnica:** steep, cobbled one-way lanes. With the 260 kg CRF, ride straight to the guesthouse car park, then walk.
+- **Banská Štiavnica:** steep, cobbled one-way lanes. With the heavier bike, ride straight to the guesthouse car park, then walk.
 - **Tolls:** Slovak motorways are **free for motorcycles** (no e-vignette needed; tolls.eu, Jan 2026). Check eznamka.sk before the trip.
 
 ## Food
 - **Podhale street food:** **oscypek** (grilled smoked sheep cheese with cranberry), sold from roadside stalls around Bukowina and Łysa Polana. Buy from stalls with the official "oscypek" label. Summer cheese is often a cow-milk copy.
-- **Lunch in Ždiar** · [Goral at Penzión Tatry](https://penziontatryzdiar.sk/), Ždiar 680, has parking outside. Check Sunday hours and use the alternatives below if closed.
-  - **Ždiarsky dom** restaurant, next to the Goral folk museum of the same name: grilled trout, ribs, bryndzové pirohy, terrace with mountain view (unconfirmed, newest source undated Lonely Planet)
+- **Lunch in Ždiar** · [Goral at Penzión Tatry](https://penziontatryzdiar.sk/), Ždiar 680, has parking outside. Check Sunday hours and try Kamzík Resort if closed.
   - **Kamzík Resort restaurant:** Goral and Slovak dishes, summer terrace facing the Belianske Tatry (unconfirmed, newest source undated tatry.sk)
-  - Penzión Goralturist is dropped: its listing only mentions home cooking for guests, not a restaurant.
 - **Slovak dish:** **bryndzové halušky** (potato dumplings with sheep cheese and bacon). It is on every menu. Try it once here.
 - **Dinner in Banská Štiavnica:**
   - **Monarchia:** "Monarchia halušky", beef cheeks, garden with a town view. Open 11:00–20:00 on Sundays (Fri–Sat to 22:00). Reviews up to Oct 2026 are very good.
@@ -104,7 +104,6 @@ These departures are earlier than the usual 09:00 because both starts add a ride
 - https://www.gminapiatek.pl/wp-content/uploads/2025/07/Wytyczne-GPR-2025-DW-zalaczniki-1.pdf#page=44 (2025 road inventory, Gródek–Dąbrowa)
 - https://conadrogach.pl/wyznaczanie-trasy/nowy-sacz-lysa-polana/ (DW969 and DW960 route estimates, checked 2026)
 - https://visitmalopolska.pl/-/piec-najpiekniejszych-tras-samochodowych-malopolski (regional tourism board, Snozka viewpoint, checked 2026)
-- https://router.project-osrm.org (2026, checked 19.12.2026)
 - https://slovakia.travel/en/road-of-liberty-cycling-route-vysoke-tatry (undated; scenery only)
 - https://www.bestbikingroads.com/motorcycle-roads/slovakia/slovakia/ride/around-the-tatras (2014, newest comment 2015; scenery and debris warning only)
 - https://www.noviny.sk/slovensko/926208-vyfrezovana-cesta-v-tatranskej-lomnici-caka-leto-plne-obmedzeni (2024, Tatranská Lomnica road surface)
@@ -115,9 +114,7 @@ These departures are earlier than the usual 09:00 because both starts add a ride
 - https://autovig.eu/en/vignette-slovakia/ (undated)
 - https://www.zlavomat.sk/podnik/27532-penzion-kachelman (2026, reviews up to Dec 2026)
 - https://www.startitup.sk/?p=317212 (2019, centre parking rules)
-- https://www.lonelyplanet.com/pois/1253499 (undated)
 - https://tatry.sk/en/restaurant-kamzik-resort (undated)
-- https://tatry.sk/en/pension-goralturist (undated, 2026 photos)
 - https://spectator.sme.sk/business/c/where-to-enjoy-halusky-slovakia-s-top-rated-kolibas (2025)
 - https://www.falstaff.com/en/restaurants/pivovar-erb-banska-stiavnica (2026 guide)
 - https://wanderlog.com/place/details/2701933/pivovar-erb (undated, mixed reviews)

@@ -4,17 +4,21 @@
 
 ## Today’s ride
 
-**~735 km · Start 07:00 in Vilnius · Finish ~17:00 in Poland**
+**Transit · ~735 km · ~8 h riding · Motorway 57% · 07:00 LT–17:00 PL · Arrive by 18:29 · Sunset 19:29**
 
-**After departure all times are Polish**, one hour behind Lithuania. Tap a destination while parked. Maps uses your current location.
+**Today** · We ride from Vilnius through Dzūkija and down Via Baltica to lunch in Kazimierz Dolny, then along the Vistula to Sandomierz. **Times are Polish after departure**, one hour behind Lithuania.
+
+[Preview · Vilnius → Kazimierz → Sandomierz](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Vilnius%2C+Lithuania&destination=Camping+Browarny%2C+%C5%BBwirki+i+Wigury+1%2C+Sandomierz%2C+Poland&waypoints=Lazdijai%2C+Lithuania%7CParking+Senatorska%2C+Kazimierz+Dolny%2C+Poland%7CAnnopol%2C+Lubelskie%2C+Poland) · [Choices on the road](#choices-on-the-road) · [Tonight](#tonight)
 
 | Leave | Tap to navigate | At the stop |
 |---|---|---|
-| 07:00 LT | [Suwałki](https://www.google.com/maps/dir/?api=1&destination=Suwa%C5%82ki%2C+Poland&travelmode=driving&waypoints=Jieznas%2C+Lithuania%7CAlytus%2C+Lithuania%7CLazdijai%2C+Lithuania) via Alytus | 08:45 PL · Breakfast nearby, 30 min. |
-| 09:15 | [Kazimierz · Senatorska](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Parking+Senatorska%2C+Kazimierz+Dolny%2C+Poland&waypoints=Pu%C5%82awy%2C+Poland) | S61 → S8 → Warsaw bypass → S17. Choose breaks en route. Follow marina motorcycle signs. Lunch and a walk until 15:15. |
-| 15:15 | [Camping Browarny](https://www.google.com/maps/dir/?api=1&destination=Camping+Browarny%2C+%C5%BBwirki+i+Wigury+1%2C+Sandomierz%2C+Poland&travelmode=driving&waypoints=Opole+Lubelskie%2C+Poland%7CAnnopol%2C+Lubelskie%2C+Poland%7CZawichost%2C+Poland) | Via Annopol bridge and Zawichost. Arrive ~17:00. |
+| 07:00 LT · Vilnius | [Suwałki via Alytus](https://www.google.com/maps/dir/?api=1&destination=Suwa%C5%82ki%2C+Poland&travelmode=driving&waypoints=Jieznas%2C+Lithuania%7CAlytus%2C+Lithuania%7CLazdijai%2C+Lithuania) | Breakfast · Arrive 08:45 PL, 30 min. |
+| 09:15 · Suwałki | [Kazimierz · Senatorska](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Parking+Senatorska%2C+Kazimierz+Dolny%2C+Poland&waypoints=Pu%C5%82awy%2C+Poland) | Lunch and walk · Kazimierz Dolny until 15:15. |
+| 15:15 · Kazimierz | [Camping Browarny](https://www.google.com/maps/dir/?api=1&destination=Camping+Browarny%2C+%C5%BBwirki+i+Wigury+1%2C+Sandomierz%2C+Poland&travelmode=driving&waypoints=Opole+Lubelskie%2C+Poland%7CAnnopol%2C+Lubelskie%2C+Poland%7CZawichost%2C+Poland) | Sleep · Via Annopol and Zawichost, arrive ~17:00. |
 
-**Kazimierz on foot** · The pin is the Senatorska approach. A 2026 event guide identified motorcycle parking at the marina. Check signs on arrival, or use [Puławska parking](https://www.google.com/maps/dir/?api=1&destination=Parking%2C+Pu%C5%82awska%2C+Kazimierz+Dolny%2C+Poland&travelmode=driving) if directed away. Allow roughly 5–10 min each way from the waterfront to [the market square](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Rynek%2C+Kazimierz+Dolny%2C+Poland). Leave the bikes outside the square. [Square photos](https://www.google.com/maps/search/?api=1&query=Rynek%2C+Kazimierz+Dolny%2C+Poland) · [Lunch ideas](#food)
+**To Kazimierz** · S61 → S8 → Warsaw bypass → S17, then DW824 via Puławy. Take breaks as needed. Follow the marina motorcycle signs on arrival.
+
+**Kazimierz on foot** · The pin is the Senatorska approach. A 2026 event guide identified motorcycle parking at the marina. Check signs on arrival, or use [Puławska parking](https://www.google.com/maps/dir/?api=1&destination=Parking%2C+Pu%C5%82awska%2C+Kazimierz+Dolny%2C+Poland&travelmode=driving) if directed away. Allow roughly 5–10 min each way from the waterfront to [the market square](https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Rynek%2C+Kazimierz+Dolny%2C+Poland). Leave the bikes outside the square. [Market square on Maps](https://www.google.com/maps/search/?api=1&query=Rynek%2C+Kazimierz+Dolny%2C+Poland) · [Lunch ideas](#food)
 
 ### Choices on the road
 
@@ -22,17 +26,22 @@
 - **Żyrzyn** · [Skip Kazimierz and ride to Browarny](https://www.google.com/maps/dir/?api=1&destination=Camping+Browarny%2C+%C5%BBwirki+i+Wigury+1%2C+Sandomierz%2C+Poland&travelmode=driving&waypoints=Opole+Lubelskie%2C+Poland%7CAnnopol%2C+Lubelskie%2C+Poland%7CZawichost%2C+Poland) if delayed. Keep a lunch break and avoid ferry shortcuts.
 - **Sandomierz** · Stay at Browarny unless both riders feel fresh and the next camp confirms secure parking. Check the arrival estimate after a break.
 
-| Leave by | Optional overnight | Extra ride |
+| Leave | Tap to navigate | At the stop |
 |---|---|---|
-| 15:30 | [Camping 202 · Tarnów](https://www.google.com/maps/dir/?api=1&destination=Camping+202+Pod+Jab%C5%82oniami%2C+Pi%C5%82sudskiego+28A%2C+Tarn%C3%B3w%2C+Poland&travelmode=driving&waypoints=Tarnobrzeg%2C+Poland%7CMielec%2C+Poland%7CRadomy%C5%9Bl+Wielki%2C+Poland) | 110–115 km · 2–2½ h |
-| 17:15 | [Lake Tarnobrzeskie](https://www.google.com/maps/dir/?api=1&destination=50.55062%2C21.63610&travelmode=driving&waypoints=Tarnobrzeg%2C+Poland) | 20–25 km · 30–45 min |
+| 15:30 · Sandomierz | [Camping 202 · Tarnów](https://www.google.com/maps/dir/?api=1&destination=Camping+202+Pod+Jab%C5%82oniami%2C+Pi%C5%82sudskiego+28A%2C+Tarn%C3%B3w%2C+Poland&travelmode=driving&waypoints=Tarnobrzeg%2C+Poland%7CMielec%2C+Poland%7CRadomy%C5%9Bl+Wielki%2C+Poland) | Optional sleep · 110–115 km, 2–2½ h. |
+| 17:15 · Sandomierz | [Lake Tarnobrzeskie](https://www.google.com/maps/dir/?api=1&destination=50.55062%2C21.63610&travelmode=driving&waypoints=Tarnobrzeg%2C+Poland) | Optional sleep · 20–25 km, 30–45 min. |
 
-**Tonight** · [Browarny](#overnight-stop) · [+48 604 403 869](tel:+48604403869). Old town ~10 min on foot uphill via steep steps. Overnight security is unconfirmed. Call to check whether both bikes can stay beside the tents behind locked gates. For either extension arrive by 18:00.
+For either optional overnight arrive by 18:00.
 
-## Overnight stop
+## Tonight
+
+**Sandomierz · 1 night**
+
+Camping Browarny · [+48 604 403 869](tel:+48604403869) · **security unconfirmed**: ask whether both bikes can stay beside the tents behind locked gates · [Navigate](https://www.google.com/maps/dir/?api=1&destination=Camping+Browarny%2C+%C5%BBwirki+i+Wigury+1%2C+Sandomierz%2C+Poland&travelmode=driving)
+
 - **Camping Browarny**, ul. Żwirki i Wigury 1, Sandomierz (campsite)
   - Open 10.04–30.10 (ACSI 2026; an Oct 2026 review confirms it was still open).
-  - 10-min walk to the old town, but up **steep steps** (2026 reviews). Pace the older rider's knees. Supermarket 200 m away.
+  - 10-min walk to the old town, but up **steep steps** (2026 reviews). Take the steps slowly; allow extra time for anyone who finds steep steps hard. Supermarket 200 m away.
   - Phone +48 15 833 27 03 (Alan Rogers, 2026 brochure) / +48 604 403 869 (2026 brochure). Confirm before you go.
   - **Cash only** (May 2026 review). Price ~155 PLN per night in 2026 (motorhome + 2), so expect ~100–130 PLN for 2 tents + 2 bikes; reviewers call it pricey.
   - **Expressway noise:** an Aug 2026 review advises earplugs. **Ask for a pitch away from the road and bring earplugs** (sleep issues).
@@ -61,10 +70,10 @@
 
 ## Summary
 - **Day type:** transit
-- **Distance:** ~735 km (OSRM routing, checked)
+- **Distance:** ~735 km (OSRM estimate)
 - **Motorway/expressway:** ~416 km, 57% ✅ (rule: 50–70%)
 - **Riding time:** ~8 h 10 min (motorway at 120 km/h, B-roads at 60–75 km/h)
-- **Stops:** ~2 h 40 min, including lunch and a walk in Kazimierz Dolny · [original saved map](https://maps.app.goo.gl/wkPvsHeRBsCYGAVR8)
+- **Stops:** ~2 h 40 min, including lunch and a walk in Kazimierz Dolny
 - **Departure:** 07:00 Vilnius time = 06:00 PL ✅
 - **Arrival:** ~17:00
 - **Sunset in Sandomierz:** ~19:29, so you arrive ~2 h 30 min before ✅
@@ -100,7 +109,7 @@
 - **Border:** Poland has run checks on the Lithuanian border since July 2025. The current extension runs to **30.03.2027** (Oct 2026 reports; LRT says 02.04.2027). Nothing is decided for Aug 2027, and the 2-year legal limit for these controls falls in July 2027. **Unconfirmed for the trip dates:** check in Aug 2027. Carry passports/ID and bike papers either way.
 - **Speed:** section speed control and cameras on S61/S8/S17. Polish expressway limit is 120 km/h. Lithuania has many average-speed cameras.
 - **Kazimierz on a summer Saturday:** crowded. Park the bikes on the edge of the centre (paid parking). Don't ride into the market square.
-- **Polished cobbles** in Kazimierz and Sandomierz old towns are slippery when wet, and the CRF is heavy. Park and walk.
+- **Polished cobbles** in Kazimierz and Sandomierz old towns are slippery when wet, and the heavier bike is hard to hold there. Park and walk.
 - **Long day:** keep to the stops. Tiredness is the main risk on day 1.
 - **Gravel:** none today, so no rain alternative is needed. In heavy rain, use variant A (all motorway).
 
@@ -132,7 +141,6 @@
 - https://www.campercontact.com/en/voivodato-de-subcarpacia/tarnobrzeg/196593/kempingowa-przystan-jezioro-tarnobrzeskie (July 2026 guest review, location and traffic noise)
 - https://weatherspark.com/m/87425/8/Average-Weather-in-August-in-Tarnobrzeg-Poland (climate averages, undated, checked 2026)
 - https://yandex.com.tr/hava/en/tarnobrzeg/date/august/28 (28 August daylight estimate, checked 2026)
-- https://router.project-osrm.org (2026, checked 19.12.2026)
 - https://www.eurocampings.co.uk/poland/swietokrzyskie/sandomierz/camping-browarny-201-114681 (2026, season)
 - https://park4night.com/de/place/42820 (2026, reviews up to Oct 2026)
 - https://alanrogers.com/pl3262 (undated; phone only)
@@ -145,7 +153,6 @@
 - https://www.otomoto.pl/news/s61-obwodnica-lomzy-domyka-via-baltica (2025)
 - https://hopsa.io/en/blog/post/kazimierz-dolny-guide-to-the-best-restaurants (2025)
 - https://wanderlog.com/place/details/2752929/zielona-tawerna (2026, reviews up to Feb 2026)
-- https://www.lonelyplanet.com/pois/1057492 (undated)
 - https://foodle.pro/restaurants/gault-millau-restaurants/c-poland/sandomierz (2026 page, guide year not stated)
 - https://wanderlog.com/list/geoCategory/312256/best-spots-for-lunch-in-sandomierz (2025)
 - Sunset: NOAA solar formula, checked against https://sunrisesunset.io (astronomical, no expiry; ±3 min)

@@ -10,29 +10,29 @@
 
 **Still in Tjentište after the Sunday Lukomir start?** [Use the longer morning](#from-sutjeska). Everyone else starts here.
 
-**Preview to Lehel** · [From Uspinjaca](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Hrvatin+49%2C+Sarajevo%2C+Bosnia+and+Herzegovina&destination=Lehel+Vend%C3%A9gh%C3%A1z%2C+Lehel+utca+11%2C+Szeksz%C3%A1rd%2C+Hungary&waypoints=Maglaj%2C+Bosnia+and+Herzegovina%7CDoboj%2C+Bosnia+and+Herzegovina%7COd%C5%BEak%2C+Posavina%2C+Bosnia+and+Herzegovina%7CGrani%C4%8Dni+prijelaz+Svilaj%2C+Croatia) · [From Grand Duplex](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Evlije+%C4%8Celebije+113%2C+Sarajevo%2C+Bosnia+and+Herzegovina&destination=Lehel+Vend%C3%A9gh%C3%A1z%2C+Lehel+utca+11%2C+Szeksz%C3%A1rd%2C+Hungary&waypoints=Maglaj%2C+Bosnia+and+Herzegovina%7CDoboj%2C+Bosnia+and+Herzegovina%7COd%C5%BEak%2C+Posavina%2C+Bosnia+and+Herzegovina%7CGrani%C4%8Dni+prijelaz+Svilaj%2C+Croatia) · [Svilaj → Szálka camp](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Grani%C4%8Dni+prijelaz+Svilaj%2C+Croatia&destination=46.27039%2C18.62683). Use the rows from your current location.
+**Preview to Lehel** · [From Uspinjaca](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Hrvatin+49%2C+Sarajevo%2C+Bosnia+and+Herzegovina&destination=Lehel+Vend%C3%A9gh%C3%A1z%2C+Lehel+utca+11%2C+Szeksz%C3%A1rd%2C+Hungary&waypoints=Maglaj%2C+Bosnia+and+Herzegovina%7CGrani%C4%8Dni+prijelaz+Svilaj%2C+Croatia) · [From Grand Duplex](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Evlije+%C4%8Celebije+113%2C+Sarajevo%2C+Bosnia+and+Herzegovina&destination=Lehel+Vend%C3%A9gh%C3%A1z%2C+Lehel+utca+11%2C+Szeksz%C3%A1rd%2C+Hungary&waypoints=Maglaj%2C+Bosnia+and+Herzegovina%7CGrani%C4%8Dni+prijelaz+Svilaj%2C+Croatia) · [Svilaj → Szálka camp](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Grani%C4%8Dni+prijelaz+Svilaj%2C+Croatia&destination=46.27039%2C18.62683). Use the rows from your current location.
 
 | Leave | Tap to navigate | At the stop |
 |---|---|---|
-| 09:00 · Sarajevo | [Maglaj](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Maglaj%2C+Bosnia+and+Herzegovina) | Lunch · Choose [room or camp](#sleep-near-szekszárd). |
+| 09:00 · Sarajevo | [Maglaj](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Maglaj%2C+Bosnia+and+Herzegovina) | Lunch · Choose [room or camp](#tonight). |
 | 12:30 · Maglaj | [Svilaj via Doboj and Odžak](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Grani%C4%8Dni+prijelaz+Svilaj%2C+Croatia&waypoints=Doboj%2C+Bosnia+and+Herzegovina%7COd%C5%BEak%2C+Posavina%2C+Bosnia+and+Herzegovina) | Border · Bosnia to Croatia, documents ready. |
 | ~14:30 · Svilaj | [Lehel guesthouse](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Lehel+Vend%C3%A9gh%C3%A1z%2C+Lehel+utca+11%2C+Szeksz%C3%A1rd%2C+Hungary) or [Szálka lakeside camp](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=46.27039%2C18.62683) | Sleep · Follow A5 and M6 into Hungary. |
 
 ## Riding notes
 
-- **Sarajevo** · From your location cross town towards A1 north to Zenica. Use M-17 through gaps. Aim for 11:30–11:45. Choose [room or camp](#sleep-near-szekszárd).
+- **Sarajevo** · From your location cross town towards A1 north to Zenica. Use M-17 through gaps. Aim for 11:30–11:45. Choose [room or camp](#tonight).
 - **Maglaj** · M-17 past Modriča, M-14.1 and A1. Aim for the border by 14:00 and clear by 14:30.
 - **Svilaj** · Stay on A5 past Osijek and M6 north. Check the last turn before Szekszárd.
 
-**Travel notes** · [Room or tent](#sleep-near-szekszárd) · [Border and tolls](#svilaj-and-tolls)
+**Travel notes** · [Room or tent](#tonight) · [Border and tolls](#svilaj-and-tolls)
 
 ## From Sutjeska
 
-**Only after the delayed Lukomir stay · ~485 km · ~52% motorway · ~6 h 25 riding · 09:00–17:35.** [Preview · Tjentište to Svilaj](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Grani%C4%8Dni+prijelaz+Svilaj%2C+Croatia&origin=Tjenti%C5%A1te%2C+Bosnia+and+Herzegovina&waypoints=Fo%C4%8Da%2C+Bosnia+and+Herzegovina%7CTrnovo%2C+Republika+Srpska%2C+Bosnia+and+Herzegovina%7CIlid%C5%BEa%2C+Bosnia+and+Herzegovina%7CMaglaj%2C+Bosnia+and+Herzegovina%7CDoboj%2C+Bosnia+and+Herzegovina%7COd%C5%BEak%2C+Posavina%2C+Bosnia+and+Herzegovina)
+**Only after the delayed Lukomir stay · ~485 km · ~52% motorway · ~6 h 25 riding · 09:00–17:35.** [Preview · Tjentište to Svilaj](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Tjenti%C5%A1te%2C+Bosnia+and+Herzegovina&destination=Grani%C4%8Dni+prijelaz+Svilaj%2C+Croatia&waypoints=Trnovo%2C+Republika+Srpska%2C+Bosnia+and+Herzegovina%7CMaglaj%2C+Bosnia+and+Herzegovina)
 
 | Leave | Tap to navigate | At the stop |
 |---|---|---|
-| 09:00 · Košuta / camp | [Maglaj via Foča and Trnovo](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Maglaj%2C+Bosnia+and+Herzegovina&waypoints=Fo%C4%8Da%2C+Bosnia+and+Herzegovina%7CTrnovo%2C+Republika+Srpska%2C+Bosnia+and+Herzegovina%7CIlid%C5%BEa%2C+Bosnia+and+Herzegovina) | Lunch · Choose [room or camp](#sleep-near-szekszárd). |
+| 09:00 · Košuta / camp | [Maglaj via Foča and Trnovo](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Maglaj%2C+Bosnia+and+Herzegovina&waypoints=Fo%C4%8Da%2C+Bosnia+and+Herzegovina%7CTrnovo%2C+Republika+Srpska%2C+Bosnia+and+Herzegovina%7CIlid%C5%BEa%2C+Bosnia+and+Herzegovina) | Lunch · Choose [room or camp](#tonight). |
 | 14:00 · Maglaj | [Svilaj via Doboj and Odžak](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Grani%C4%8Dni+prijelaz+Svilaj%2C+Croatia&waypoints=Doboj%2C+Bosnia+and+Herzegovina%7COd%C5%BEak%2C+Posavina%2C+Bosnia+and+Herzegovina) | Border · Bosnia to Croatia, documents ready. |
 | ~16:00 · Svilaj | [Lehel guesthouse](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Lehel+Vend%C3%A9gh%C3%A1z%2C+Lehel+utca+11%2C+Szeksz%C3%A1rd%2C+Hungary) or [Szálka lakeside camp](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=46.27039%2C18.62683) | Sleep · Follow A5 and M6 into Hungary. |
 
@@ -44,9 +44,11 @@
 
 **Time check** · Allow ~15 min extra for the camp approach, ETA ~16:25 from Sarajevo or ~17:50 from Sutjeska. If the border costs the margin, choose the shorter confirmed stay. After 16:30 try [Villány via Bóly](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Andoravend%C3%A9gh%C3%A1z%2C+Vill%C3%A1ny%2C+Hungary&waypoints=B%C3%B3ly%2C+Hungary) only if Maps still shows arrival by 18:11. [Andoravendégház](https://www.booking.com/hotel/hu/andoravendeghaz-villany.html) lists private parking. **Security unconfirmed** · ask through the listing about a locked gate for both bikes. If stopping early adds too much time tomorrow, shorten the stops at Košice and Dukla. Never race the sunset.
 
-**Food and views** · Lunch in Maglaj, try Kameni Zamak or a busy bakery for burek. Keep lunch near the route if behind. From Lehel walk ~300 m to Garay tér, then try Aranykulacs for Hungarian soup. For Szálka pick up dinner, breakfast and water near Mohács. Skip the evening town walk in rain. In Bosnia stay on used roads and marked paths. Check the [mine map](https://mail.euforbih.org/pazimine) before walking. Avoid grassy shortcuts, rock cuts and tunnel stops.
+**Food and views** · Lunch in Maglaj, try Kameni Zamak or a busy bakery for burek. Keep lunch near the route if behind. From Lehel walk ~300 m to Garay tér, then try Aranykulacs for Hungarian soup. For Szálka pick up dinner, breakfast and water near Mohács. Skip the evening town walk in rain. In Bosnia stay on used roads and marked paths. Check the [mine map](https://www.euforbih.org/index.php/en/bih-minefield-maps) before walking. Avoid grassy shortcuts, rock cuts and tunnel stops.
 
-## Sleep near Szekszárd
+## Tonight
+
+**Szekszárd or Szálka · 1 night**
 
 Allow ~15–20 min extra to rejoin the motorway tomorrow from the lake.
 

@@ -10,7 +10,7 @@
 
 Keep Augustów and Budzisko in Maps. Reject any reroute via Belarus.
 
-[Preview · Buda → Vilnius](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Restauracja+i+Pensjonat+Buda%2C+Jagiello%C5%84ska+4%2C+Krosno%2C+Poland&destination=Vilnius%2C+Lithuania&waypoints=Mi%C4%99dzyrzec+Podlaski%2C+Poland%7CSiemiatycze%2C+Poland%7CBielsk+Podlaski%2C+Poland%7CAugust%C3%B3w%2C+Poland%7CBudzisko%2C+powiat+suwalski%2C+Poland) · [Krosno camp → Vilnius](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Camper+Park+MOSiR%2C+Bursaki%2C+Krosno%2C+Poland&destination=Vilnius%2C+Lithuania&waypoints=Mi%C4%99dzyrzec+Podlaski%2C+Poland%7CSiemiatycze%2C+Poland%7CBielsk+Podlaski%2C+Poland%7CAugust%C3%B3w%2C+Poland%7CBudzisko%2C+powiat+suwalski%2C+Poland) · Use the rows from your actual stay. Times in the first column are Polish until the border. Allow 2½ h for breaks and up to an extra hour for traffic or roadworks.
+[Preview · Buda → Vilnius](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Restauracja+i+Pensjonat+Buda%2C+Jagiello%C5%84ska+4%2C+Krosno%2C+Poland&destination=Vilnius%2C+Lithuania&waypoints=Bielsk+Podlaski%2C+Poland%7CAugust%C3%B3w%2C+Poland%7CBudzisko%2C+powiat+suwalski%2C+Poland) · [Krosno camp → Vilnius](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Camper+Park+MOSiR%2C+Bursaki%2C+Krosno%2C+Poland&destination=Vilnius%2C+Lithuania&waypoints=Bielsk+Podlaski%2C+Poland%7CAugust%C3%B3w%2C+Poland%7CBudzisko%2C+powiat+suwalski%2C+Poland) · Use the rows from your actual stay. Times in the first column are Polish until the border. Allow 2½ h for breaks and up to an extra hour for traffic or roadworks.
 
 | Leave | Tap to navigate | At the stop |
 |---|---|---|
@@ -26,7 +26,13 @@ Keep Augustów and Budzisko in Maps. Reject any reroute via Belarus.
 
 **Evening ride** · Expect to finish after dark. At Suwałki check the weather, lights and how you both feel. If tired, stop and rest. Treat the arrival window as an estimate and keep the breaks even if traffic is slow.
 
-**Roads** · Carry ID. No motorcycle tolls expected on these Polish and Lithuanian roads. Check [GDDKiA](https://drogi.gddkia.gov.pl/) for works and [Via Lietuva](https://vialietuva.lt/) for changes before departure. Watch for wildlife and turning traffic on DK8. Use the Vilnius pin only as a city destination.
+**Roads** · Carry ID. No motorcycle tolls expected on these Polish and Lithuanian roads. Check [GDDKiA road conditions](https://drogi.gddkia.gov.pl/) for works and [Via Lietuva](https://vialietuva.lt/) for changes before departure. Watch for wildlife and turning traffic on DK8. Use the Vilnius pin only as a city destination.
+
+## What to avoid
+
+- **Night wildlife** · Deer and moose on DK8 and the Lithuanian A5/A1 after dark. Ride at a moderate speed, use high beam where allowed and take a break at Suwałki if tired.
+- **Belarus routings** · Keep Augustów and Budzisko as waypoints.
+- **Average-speed sections** · Poland’s S-roads and many Lithuanian sections have section control.
 
 ## Sources
 
@@ -37,4 +43,3 @@ Keep Augustów and Budzisko in Maps. Reject any reroute via Belarus.
 - https://vialietuva.lt/en/via-toll-en (undated)
 - https://vialietuva.lt/en/news/in-preparation-for-the-launch-of-the-e-tolling-system-annual-vignettes-will-no-longer-be-available-starting-this-summer (2026)
 - https://www.greatbritishchefs.com/features/lublin-food-guide (undated)
-- https://visit.podlaskie.eu/en/tourism/taste-podlaskie (undated)

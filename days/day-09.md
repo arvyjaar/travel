@@ -18,7 +18,7 @@
 | Afternoon | Rest · Coffee and village photos. |
 | Evening | Dinner · Confirm tomorrow’s route and packed lunch. |
 
-[Staying in Umoljani?](#if-staying-in-umoljani) · [Second night](#second-night)
+[Staying in Umoljani?](#if-staying-in-umoljani) · [Second night](#tonight--night-2-of-2)
 
 ## Food and tomorrow
 
@@ -32,15 +32,17 @@ Confirm dinner and tomorrow’s breakfast with the host. For Monday departure, [
 
 **Longer option for your friend** · Continue towards Umoljani only if conditions and markings are clear. The full return can take ~5–7 hours with breaks. Check the distance on an offline map before leaving, carry lunch and water, and agree on a turnaround time and check-in with the host. Meet back at the guesthouse before dinner. Your lunch plans can stay local.
 
-**If wet, foggy or windy** · Stay in the village and away from the exposed rim. Check the [EUFOR mine map](https://mail.euforbih.org/pazimine) before walking. Stay on marked paths and used lanes. Avoid shortcuts across meadows or down into the canyon.
+**If wet, foggy or windy** · Stay in the village and away from the exposed rim. Check the [EUFOR mine map](https://www.euforbih.org/index.php/en/bih-minefield-maps) before walking. Stay on marked paths and used lanes. Avoid shortcuts across meadows or down into the canyon.
 
 ## If staying in Umoljani
 
 Keep the second night at Bed and Breakfast Umoljani. Have a slow breakfast and lunch locally. If you want a walk, follow the marked route towards Gradina and turn back whenever you like. Use the same 3–5 km round-trip limit. The longer Gradina–Studeni potok circuit is optional for your friend.
 
-## Second night
+## Tonight · night 2 of 2
 
-**Parking security unconfirmed at both bases.** Use the [two-night arrangements from Day 8](day-08.md#two-nights-in-the-mountains), including controlled access while the bikes stay parked throughout the rest day.
+**Lukomir or Umoljani · night 2 of 2**
+
+**Parking security unconfirmed at both bases.** Use the [two-night arrangements from Day 8](day-08.md#tonight--2-nights), including controlled access while the bikes stay parked throughout the rest day.
 
 ## Sources
 

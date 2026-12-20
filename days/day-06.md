@@ -4,42 +4,38 @@
 
 ## Today’s ride
 
-**Travel · ~135–150 km via GPX · ~4–5 h riding · 09:00–17:25 · Arrive by 18:25**
+**Travel · ~135–150 km · ~4–5 h riding · Gravel ~10–15 km (unverified) · 09:00–17:25 · Arrive by 18:25 · Sunset 19:25**
 
-**Ride for the views from the saddle.** The first descent to Bugojno is wooded. The day opens up over Makljen, then R-418 climbs above the islands of Rama Lake. Save time for the last stretch to Blidinje Lake between Vran and Čvrsnica.
+**Today** · We ride from Kupres over Makljen to the islands of Rama Lake, cross the mountains on the dry track to Blidinje Lake and sleep in Masna Luka. At the Varvara panorama choose the [gravel crossing](#riding-the-wikiloc-track) or the [paved fallback](#paved-fallback-via-tomislavgrad).
 
-**Shop before the crossing** · [Food for two through Saturday breakfast](#blidinje-shopping-list) goes in the panniers at Bugojno.
-
-**Parking security unconfirmed at all Blidinje stays.** Arrange two nights, meals and controlled parking before departure.
-
-[Download the full Rama → Blidinje → Pločno → Donja Drežnica GPX](../tracks/bih-ramsko-jezero-blidinje-jezero-vrh-plocno-donja-dreznica.gpx) · [Where to join and decide](#riding-the-wikiloc-track)
-
-**[Rama Lake → Blidinje Lake · driving](https://www.google.com/maps/dir/43.820754,17.4751654/43.740677,17.526707/43.734217,17.521793/43.72898,17.519968/43.727062,17.528788/43.615579,17.500498/@43.6824911,17.5033946,8977m/data=!3m1!1e3!4m2!4m1!3e0?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D)**
-
-[Preview · Blidinje Lake → Pansion Vilinac, Masna Luka](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=43.615579%2C17.500498&destination=Pansion+Vilinac%2C+Masna+Luka%2C+Blidinje%2C+Bosnia+and+Herzegovina)
-
-Start the driving link at the Varvara panorama. Check that Maps keeps all four intermediate points and heads across the mountains to Blidinje Lake. If it sends you through Tomislavgrad, that’s the paved fallback.
-
-**Preview from home · paved roads** · [Kupres → Šćit](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Franjeva%C4%8Dki+samostan+Rama+%C5%A0%C4%87it%2C+Bosnia+and+Herzegovina&waypoints=Bingo+Hipermarket%2C+Ciglane+I%2C+Bugojno%2C+Bosnia+and+Herzegovina%7CGornji+Vakuf-Uskoplje%2C+Bosnia+and+Herzegovina%7CProzor%2C+Prozor-Rama%2C+Bosnia+and+Herzegovina&origin=Hotel+Kupres%2C+Kupres%2C+Bosnia+and+Herzegovina) · [Šćit → Blidinje via Tomislavgrad](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=43.615579%2C17.500498&waypoints=43.820740%2C17.475550%7CTomislavgrad%2C+Bosnia+and+Herzegovina%7CKongora%2C+Tomislavgrad%2C+Bosnia+and+Herzegovina&origin=Franjeva%C4%8Dki+samostan+Rama+%C5%A0%C4%87it%2C+Bosnia+and+Herzegovina) · [Full paved fallback](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Pansion+Vilinac%2C+Masna+Luka%2C+Blidinje%2C+Bosnia+and+Herzegovina&waypoints=Bingo+Hipermarket%2C+Ciglane+I%2C+Bugojno%2C+Bosnia+and+Herzegovina%7CGornji+Vakuf-Uskoplje%2C+Bosnia+and+Herzegovina%7CMakljen%2C+Prozor-Rama%2C+Bosnia+and+Herzegovina%7CProzor%2C+Prozor-Rama%2C+Bosnia+and+Herzegovina%7CFranjeva%C4%8Dki+samostan+Rama+%C5%A0%C4%87it%2C+Bosnia+and+Herzegovina%7C43.820740%2C17.475550%7CTomislavgrad%2C+Bosnia+and+Herzegovina%7CKongora%2C+Tomislavgrad%2C+Bosnia+and+Herzegovina%7C43.615579%2C17.500498&origin=Hotel+Kupres%2C+Kupres%2C+Bosnia+and+Herzegovina)
-
-The 13:15 crossing starts at the Varvara panorama. Other navigation links in the tables start at **your current location**.
+**Preview** · [Kupres → Šćit](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Franjeva%C4%8Dki+samostan+Rama+%C5%A0%C4%87it%2C+Bosnia+and+Herzegovina&waypoints=Bingo+Hipermarket%2C+Ciglane+I%2C+Bugojno%2C+Bosnia+and+Herzegovina%7CGornji+Vakuf-Uskoplje%2C+Bosnia+and+Herzegovina%7CProzor%2C+Prozor-Rama%2C+Bosnia+and+Herzegovina&origin=Hotel+Kupres%2C+Kupres%2C+Bosnia+and+Herzegovina) · [Varvara → Blidinje · track notes](#riding-the-wikiloc-track) · [Šćit → Blidinje, paved](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=43.615579%2C17.500498&waypoints=43.820740%2C17.475550%7CTomislavgrad%2C+Bosnia+and+Herzegovina%7CKongora%2C+Tomislavgrad%2C+Bosnia+and+Herzegovina&origin=Franjeva%C4%8Dki+samostan+Rama+%C5%A0%C4%87it%2C+Bosnia+and+Herzegovina) · [Blidinje Lake → Vilinac](https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=43.615579%2C17.500498&destination=Pansion+Vilinac%2C+Masna+Luka%2C+Blidinje%2C+Bosnia+and+Herzegovina)
 
 | Leave | Tap to navigate | At the stop |
 |---|---|---|
-| 09:00 | [Kupreška Vrata → Bingo Bugojno](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Bingo+Hipermarket%2C+Ciglane+I%2C+Bugojno%2C+Bosnia+and+Herzegovina) | M-16 north. Enjoy the view by the tunnel if the rest area is clear. Arrive ~09:45. Allow 40 min for shopping, packing and coffee. |
-| 10:25 | [Makljen Pass → Šćit peninsula](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Franjeva%C4%8Dki+samostan+Rama+%C5%A0%C4%87it%2C+Bosnia+and+Herzegovina&waypoints=Gornji+Vakuf-Uskoplje%2C+Bosnia+and+Herzegovina%7CMakljen%2C+Prozor-Rama%2C+Bosnia+and+Herzegovina%7CProzor%2C+Prozor-Rama%2C+Bosnia+and+Herzegovina) | M-16.2 through Gornji Vakuf and over Makljen. Check both bikes’ range for the remote crossing and return. Follow R-418 towards Tomislavgrad. Picnic at Šćit ~11:55–12:35. |
-| 12:35 | [Rama Lake panorama above Varvara](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=43.820740%2C17.475550&waypoints=Rumboci%2C+Prozor-Rama%2C+Bosnia+and+Herzegovina) | Return to R-418 via Ripci. Follow the north shore through Rumboci and Varvara. Pull in ~13:00 for the view and choose the GPX or paved route below. |
-| 13:15 | [Rama → Blidinje Lake](https://www.google.com/maps/dir/43.820754,17.4751654/43.740677,17.526707/43.734217,17.521793/43.72898,17.519968/43.727062,17.528788/43.615579,17.500498/@43.6824911,17.5033946,8977m/data=!3m1!1e3!4m2!4m1!3e0?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D) · [GPX instructions](#riding-the-wikiloc-track) | Allow 3 h for the crossing, then stay on M-17.5 (R-419) south towards Posušje to the lake. Arrive ~16:25 and enjoy 30 min by the water. |
-| 16:55 | [Pansion Vilinac, Masna Luka](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Pansion+Vilinac%2C+Masna+Luka%2C+Blidinje%2C+Bosnia+and+Herzegovina) | Return north on M-17.5 towards Jablanica, then follow signs for Masna Luka. Confirm the driveway with the host. Check in ~17:25. |
+| 09:00 · Hotel Kupres | [Bingo Bugojno](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Bingo+Hipermarket%2C+Ciglane+I%2C+Bugojno%2C+Bosnia+and+Herzegovina) | Shopping · Food through Saturday, coffee, 40 min. |
+| 10:25 · Bugojno | [Šćit peninsula via Makljen](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Franjeva%C4%8Dki+samostan+Rama+%C5%A0%C4%87it%2C+Bosnia+and+Herzegovina&waypoints=Gornji+Vakuf-Uskoplje%2C+Bosnia+and+Herzegovina%7CMakljen%2C+Prozor-Rama%2C+Bosnia+and+Herzegovina%7CProzor%2C+Prozor-Rama%2C+Bosnia+and+Herzegovina) | Picnic · Rama Lake monastery, ~11:55–12:35. |
+| 12:35 · Šćit | [Rama Lake panorama above Varvara](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=43.820740%2C17.475550&waypoints=Rumboci%2C+Prozor-Rama%2C+Bosnia+and+Herzegovina) | View · Choose gravel or paved, ~13:00. |
+| 13:15 · Varvara panorama | [Varvara track · stop at Blidinje](https://www.wikiloc.com/offroading-trails/bih-ramsko-jezero-blidinje-jezero-vrh-plocno-donja-dreznica-286296469) · [Track notes](#riding-the-wikiloc-track) | Gravel crossing · Allow 3 h, lake ~16:25. |
+| 16:55 · Blidinje Lake | [Pansion Vilinac, Masna Luka](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Pansion+Vilinac%2C+Masna+Luka%2C+Blidinje%2C+Bosnia+and+Herzegovina) | Sleep · Check in ~17:25. |
 
-### Paved fallback via Tomislavgrad · ~155–175 km for the day
+**On the way**
+- **Kupres → Bugojno** · M-16 north. Enjoy the view by the Kupreška Vrata tunnel if the rest area is clear. Pack [food for two through Saturday breakfast](#blidinje-shopping-list) at Bingo.
+- **Bugojno → Šćit** · M-16.2 through Gornji Vakuf and over Makljen, then R-418 towards Tomislavgrad. Check both bikes’ range for the remote crossing and a return.
+- **Šćit → Varvara** · Return to R-418 via Ripci and follow the north shore through Rumboci and Varvara.
+- **The crossing** · Use the offline track from the panorama. If unsure, take the [paved fallback](#paved-fallback-via-tomislavgrad). On reaching M-17.5, go south towards Posušje to the lake and take 30 min by the water.
+- **Lake → Masna Luka** · North on M-17.5 towards Jablanica, then signs for Masna Luka. Confirm the driveway with the host.
+- **Parking security unconfirmed at all Blidinje stays.** Arrange two nights, meals and controlled parking before departure.
 
-In wet weather or if the crossing is uncertain, use these links from the panorama instead of the last two rows.
+### Paved fallback via Tomislavgrad
+
+**~155–175 km for the day.** In wet weather or if the crossing is uncertain, use these links from the panorama instead of the last two rows.
 
 | Leave | Tap to navigate | At the stop |
 |---|---|---|
-| 13:15 | [Blidinje Lake via Tomislavgrad and Kongora](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=43.615579%2C17.500498&waypoints=Tomislavgrad%2C+Bosnia+and+Herzegovina%7CKongora%2C+Bosnia+and+Herzegovina) | Continue west on R-418 towards M-15, then R-419a via Kongora. Allow time for food and water. Arrive at the lake ~15:30 and allow 30 min for the views. |
-| 16:00 | [Pansion Vilinac, Masna Luka](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Pansion+Vilinac%2C+Masna+Luka%2C+Blidinje%2C+Bosnia+and+Herzegovina) | Follow signs to Masna Luka. Confirm the driveway with the host. Check in ~16:30. |
+| 13:15 · Varvara panorama | [Blidinje Lake via Tomislavgrad and Kongora](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=43.615579%2C17.500498&waypoints=Tomislavgrad%2C+Bosnia+and+Herzegovina%7CKongora%2C+Tomislavgrad%2C+Bosnia+and+Herzegovina) | View · Paved, lake ~15:30, 30 min. |
+| 16:00 · Blidinje Lake | [Pansion Vilinac, Masna Luka](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Pansion+Vilinac%2C+Masna+Luka%2C+Blidinje%2C+Bosnia+and+Herzegovina) | Sleep · Check in ~16:30. |
+
+Continue west on R-418 towards M-15, then R-419a via Kongora. Allow time for food and water.
 
 ## Blidinje shopping list
 
@@ -61,17 +57,33 @@ Pack for **two people, Thursday lunch through Saturday breakfast**. Choose food 
 
 ## Riding the Wikiloc track
 
-**The file contains the entire ride.** Import it offline before leaving Kupres. The mountain crossing follows ~36.5 km of the GPX, from km 1.6 to ~km 38.1. The GPX itself starts earlier at [Varvara, km 0](https://www.google.com/maps/search/?api=1&query=43.819405%2C17.489295). All four intermediate driving points match the recording at km 20.4, 21.7, 22.4 and 23.4. Compare the roads between them with the offline track if Maps recalculates.
+Download the [Varvara recording](https://www.wikiloc.com/offroading-trails/bih-ramsko-jezero-blidinje-jezero-vrh-plocno-donja-dreznica-286296469) and import it offline before leaving Kupres. The mountain crossing follows ~36.5 km of the GPX, from km 1.6 to ~km 38.1. The GPX itself starts earlier at [Varvara, km 0](https://www.google.com/maps/search/?api=1&query=43.819405%2C17.489295). The recording continues beyond [the lake stop](https://www.google.com/maps/search/?api=1&query=43.615579%2C17.500498). Treat this pin as a landmark and use a signed pull-in.
 
 1. **At the panorama** · Check the onward road locally. The first stretch is paved, but the [September 2026 driver](https://www.wikiloc.com/offroading-trails/bih-ramsko-jezero-blidinje-jezero-vrh-plocno-donja-dreznica-286296469) reported dirt after a few kilometres and intermittent asphalt later. The GPX has no surface data. Assess the road at the first change of surface, even if it comes before halfway.
-2. **If continuing directly to Blidinje** · Confirm access, dry packed gravel suitable for both bikes, and the [official mine map](https://mail.euforbih.org/pazimine) before leaving pavement. Stay on established roads. The downloaded file has gaps of up to ~3.3 km between samples. Never follow a straight line across open ground. If wet, loose, unclear or either rider is uncomfortable, retrace to R-418 and use the Papić and Kongora links above. Keep enough time to get back to R-418 by 14:30 for the paved fallback and arrival by 18:25.
+2. **If continuing directly to Blidinje** · Confirm access, dry packed gravel suitable for both bikes, and the [official mine map](https://www.euforbih.org/index.php/en/bih-minefield-maps) before leaving pavement. Stay on established roads. The downloaded file has gaps of up to ~3.3 km between samples. Never follow a straight line across open ground. If wet, loose, unclear or either rider is uncomfortable, retrace to R-418 and open the [paved route via Tomislavgrad and Kongora](#paved-fallback-via-tomislavgrad). Keep enough time to get back to R-418 by 14:30 for the paved fallback and arrival by 18:25.
 3. **On reaching M-17.5** · Follow the paved road south to Blidinje Lake. Ignore the GPX hill spur and the later Pločno climb. At the lake, end track guidance. After the break, open the Pansion Vilinac link and head back north towards Masna Luka.
 
 **Crossing time** · The original timestamps show about 2 h 23 min from the panorama to the end of the mountain crossing, including stops. At 20–40 km/h, ~36.5 km takes ~55–110 min of moving time. Allow 3 h including surface checks, breaks and photos, then ~10 min on pavement to the lake. The estimated 10–15 km of uncertain gravel comes from photos and remains unverified. The Pločno ascent contributes no distance or riding time to Day 6.
 
 After the Day 7 hike, [Day 8 starts with R-419 (M-17.5) via Doljani to Jablanica](day-08.md#todays-ride) if the road is open.
 
-## Sleep in Masna Luka · 2 nights
+## What to avoid
+
+- **The rest of the Wikiloc track** · Beyond Blidinje Lake it climbs to Pločno and descends to Donja Drežnica as a 4×4 route. Not for loaded bikes.
+- **Landmines** · The Rama and Prozor area saw fighting in 1993. Leave pavement only on the established crossing road, after checking the [mine map](https://www.euforbih.org/index.php/en/bih-minefield-maps). No meadow or forest tracks for photos.
+- **Livestock on Blidinje roads** · Cows and sheep graze unfenced along M-17.5. Slow down near herds, especially at dusk.
+- **Wet gravel** · Take the paved fallback via Tomislavgrad.
+
+## Food
+
+- **Šćit** · Picnic from the Bugojno shopping on the monastery grounds.
+- **Blidinje** · Dinner at the guesthouse, or the packed supplies. Hajdučke Vrleti serves local food if you arrange a lift.
+
+## Tonight · 2 nights
+
+**Masna Luka · 2 nights (2–4 September)**
+
+Pansion Vilinac · [+387 63 403 119](tel:+38763403119) · **security unconfirmed** · [Navigate](https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Pansion+Vilinac%2C+Masna+Luka%2C+Blidinje%2C+Bosnia+and+Herzegovina)
 
 **Confirm both nights (2–4 September) before leaving Kupres.** If the first choice is full, call the Visitor Centre before the mountain crossing. Ask for the exact entrance pin and use the confirmed host’s directions after the lake.
 
@@ -122,4 +134,4 @@ Prefer rooms at this altitude. The planning low is ~7 °C and the lakeshore is e
 - https://detektor.ba/2019/09/02/wartime-landmines-still-taking-lives-in-bosnia/?lang=en (2019)
 - https://www.mineactionreview.org/assets/downloads/BiH_Clearing_the_Mines_2025.pdf (2025)
 - https://reliefweb.int/report/bosnia-and-herzegovina/there-s-app (undated)
-- https://mail.euforbih.org/pazimine (undated, live map)
+- https://www.euforbih.org/index.php/en/bih-minefield-maps (known mine and unexploded ordnance areas)

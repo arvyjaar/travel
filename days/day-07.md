@@ -25,13 +25,15 @@ Walk up the marked Pločno trail together. **Your target is the first open views
 
 **Before separating** · Agree on a turnaround time, check-ins and what to do if either person is overdue. Leave the plan with the host. Meet at the accommodation by 17:30 or agree on one pickup point if staying outside Masna Luka. Each person needs the offline route, a charged phone, food and enough water for their own return. If either person is uncomfortable walking alone, return together.
 
-**Trail conditions unconfirmed** · The [park description](https://visit-blidinje.com/en/masna-luka-plocno/) dates from 2024. The upper trail climbs beside steep scree. Avoid the exposed section in fog or if storms threaten. Check the [EUFOR mine map](https://mail.euforbih.org/pazimine) and stay on marked paths. Avoid shortcuts on the descent.
+**Trail conditions unconfirmed** · The [park description](https://visit-blidinje.com/en/masna-luka-plocno/) dates from 2024. The upper trail climbs beside steep scree. Avoid the exposed section in fog or if storms threaten. Check the [EUFOR mine map](https://www.euforbih.org/index.php/en/bih-minefield-maps) and stay on marked paths. Avoid shortcuts on the descent.
 
 **Easier alternative** · If the initial climb looks too demanding, choose the [Masna Luka nature walk](https://visit-blidinje.com/en/idyllic-walk-in-masna-luka/) from the start. Allow ~2½ hours for 6.5 km and ~200 m of climbing past the church, springs and meadows.
 
-## Second night in Masna Luka
+## Tonight · night 2 of 2
 
-Stay at Pansion Vilinac or the same accommodation as Day 6. **Parking security unconfirmed** · Check the [two-night arrangements](day-06.md#sleep-in-masna-luka--2-nights). If staying outside Masna Luka, arrange transport both ways, including an earlier return for the shorter walk.
+**Masna Luka · night 2 of 2**
+
+Stay at Pansion Vilinac or the same accommodation as Day 6. **Parking security unconfirmed** · Check the [two-night arrangements](day-06.md#tonight--2-nights). If staying outside Masna Luka, arrange transport both ways, including an earlier return for the shorter walk.
 
 ## Food
 
@@ -54,4 +56,4 @@ If you want dinner at Hajdučke Vrleti, confirm service and a lift both ways. Le
 - https://www.vrleti.com/en/ (undated; newest news post 2020)
 - https://www.tasteofadriatic.com/post/hajdu%C4%8Dke-vrleti-the-taste-of-tradition-in-the-heart-of-blidinje (2025, Hajdučke Vrleti menu)
 - https://reliefweb.int/report/bosnia-and-herzegovina/there-s-app (undated)
-- https://mail.euforbih.org/pazimine (undated, live map)
+- https://www.euforbih.org/index.php/en/bih-minefield-maps (known mine and unexploded ordnance areas)
